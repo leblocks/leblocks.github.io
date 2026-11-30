@@ -5,7 +5,7 @@ layout: default
 <div class="intro-section">
   <p class="bio-text">
     I'm a backend software engineer building high-performance developer tooling, 
-    editor extensions, and autonomous agent skills with a minimalist mindset and an open-source focus.
+    editor extensions with a minimalist mindset and an open-source focus.
   </p>
 
   <div class="social-links">
@@ -129,107 +129,6 @@ layout: default
   </div>
 </div>
 
-<h2 class="section-title">Agentic AI Skills &amp; Tools</h2>
-<p class="section-subtitle">Production-grade tools and skills for autonomous coding agents (Universal Ctags, project resolvers, workflow automation).</p>
-
-<div class="projects-grid">
-  <!-- ctags-skill -->
-  <div class="project-card">
-    <div>
-      <div class="card-top">
-        <h3 class="project-title"><a href="https://github.com/leblocks/ctags-skill" target="_blank" rel="noopener">ctags-skill</a></h3>
-        <div class="project-badges">
-          <span class="tag-badge">Agent Skill</span>
-          <a class="star-counter" href="https://github.com/leblocks/ctags-skill/stargazers" target="_blank" rel="noopener" title="GitHub Stars">
-            ★ <span class="gh-stars" data-repo="leblocks/ctags-skill">--</span>
-          </a>
-        </div>
-      </div>
-      <p class="project-desc">
-        Fast symbol definition lookup for navigating massive codebases (~35x faster than ripgrep). Returns clean structured JSON with file, line, kind, and scope.
-      </p>
-    </div>
-    <div class="card-footer">
-      <span class="tag-badge">Universal Ctags / Bash / Batch</span>
-      <div class="card-links">
-        <a href="https://github.com/leblocks/ctags-skill" class="card-link" target="_blank" rel="noopener">Repository &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- dotnet-findproject-skill -->
-  <div class="project-card">
-    <div>
-      <div class="card-top">
-        <h3 class="project-title"><a href="https://github.com/leblocks/dotnet-findproject-skill" target="_blank" rel="noopener">dotnet-findproject-skill</a></h3>
-        <div class="project-badges">
-          <span class="tag-badge">Agent Skill</span>
-          <a class="star-counter" href="https://github.com/leblocks/dotnet-findproject-skill/stargazers" target="_blank" rel="noopener" title="GitHub Stars">
-            ★ <span class="gh-stars" data-repo="leblocks/dotnet-findproject-skill">--</span>
-          </a>
-        </div>
-      </div>
-      <p class="project-desc">
-        Teaches AI agents to resolve any C# source file to its nearest owning <code>.csproj</code> in large monorepos, enabling fast targeted builds and scoped test execution.
-      </p>
-    </div>
-    <div class="card-footer">
-      <span class="tag-badge">.NET / CLI</span>
-      <div class="card-links">
-        <a href="https://github.com/leblocks/dotnet-findproject-skill" class="card-link" target="_blank" rel="noopener">Repository &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- agent-todo-skill -->
-  <div class="project-card">
-    <div>
-      <div class="card-top">
-        <h3 class="project-title"><a href="https://github.com/leblocks/agent-todo-skill" target="_blank" rel="noopener">agent-todo-skill</a></h3>
-        <div class="project-badges">
-          <span class="tag-badge">Agent Skill</span>
-          <a class="star-counter" href="https://github.com/leblocks/agent-todo-skill/stargazers" target="_blank" rel="noopener" title="GitHub Stars">
-            ★ <span class="gh-stars" data-repo="leblocks/agent-todo-skill">--</span>
-          </a>
-        </div>
-      </div>
-      <p class="project-desc">
-        Autonomous task execution skill: scans for <code>AGENT TODO</code> markers, implements requested logic, runs verification tests, and safely cleans completed tags.
-      </p>
-    </div>
-    <div class="card-footer">
-      <span class="tag-badge">Agentic Coding</span>
-      <div class="card-links">
-        <a href="https://github.com/leblocks/agent-todo-skill" class="card-link" target="_blank" rel="noopener">Repository &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- metaprompt-skill -->
-  <div class="project-card">
-    <div>
-      <div class="card-top">
-        <h3 class="project-title"><a href="https://github.com/leblocks/metaprompt-skill" target="_blank" rel="noopener">metaprompt-skill</a></h3>
-        <div class="project-badges">
-          <span class="tag-badge">Agent Skill</span>
-          <a class="star-counter" href="https://github.com/leblocks/metaprompt-skill/stargazers" target="_blank" rel="noopener" title="GitHub Stars">
-            ★ <span class="gh-stars" data-repo="leblocks/metaprompt-skill">--</span>
-          </a>
-        </div>
-      </div>
-      <p class="project-desc">
-        Instruction-only agent skill that refines and enhances rough conversational prompts into high-specification LLM instructions without executing them.
-      </p>
-    </div>
-    <div class="card-footer">
-      <span class="tag-badge">Prompt Engineering</span>
-      <div class="card-links">
-        <a href="https://github.com/leblocks/metaprompt-skill" class="card-link" target="_blank" rel="noopener">Repository &rarr;</a>
-      </div>
-    </div>
-  </div>
-</div>
-
 <h2 class="section-title">Visual Therapy &amp; Games</h2>
 <p class="section-subtitle">Web-based visual exercises engineered to support individuals with amblyopia (lazy eye).</p>
 
@@ -279,26 +178,6 @@ layout: default
   </div>
 </div>
 
-<h2 class="section-title">Selected Gists &amp; Utilities</h2>
-
-<div class="gists-list">
-  <div class="gist-item">
-    <div class="gist-info">
-      <a href="https://gist.github.com/leblocks/e239b36a0a8e0164846b46d37e04c827" class="gist-title" target="_blank" rel="noopener">Watch-Files.ps1</a>
-      <span class="gist-desc">PowerShell Core utility to tail multiple files simultaneously with distinct color-coded console prefixes.</span>
-    </div>
-    <span class="tag-badge">PowerShell</span>
-  </div>
-
-  <div class="gist-item">
-    <div class="gist-info">
-      <a href="https://gist.github.com/leblocks/0ceba56b9c12ba32629d04acf139fc4a" class="gist-title" target="_blank" rel="noopener">powershell-bootstrap.sh</a>
-      <span class="gist-desc">Zero-dependency shell script to bootstrap PowerShell Core on Linux into <code>$HOME/pwsh</code> without root.</span>
-    </div>
-    <span class="tag-badge">Bash</span>
-  </div>
-</div>
-
 <script>
   // Fetch real-time GitHub stars for project cards
   (function fetchStars() {
@@ -325,3 +204,5 @@ layout: default
     });
   })();
 </script>
+
+<script data-goatcounter="https://leblocks-aboutme.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
